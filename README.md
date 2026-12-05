@@ -14,4 +14,7 @@ Get points by flying through rings and defeating red enemies and bosses.
 
 Thank you!
 
+You can play this from Scratch here:
+https://scratch.mit.edu/projects/1441926449/fullscreen/
+
 Kyler Stoehr
